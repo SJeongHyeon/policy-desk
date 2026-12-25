@@ -1,0 +1,85 @@
+{
+  "author": "user",
+  "baseline_commit": "e233404",
+  "note": "사용자가 검색 결과를 보기 전에 보낸 11개 문의와 기대 정책. expected는 원래 기대를 정책 ID로만 변환했고, 문구는 expected_original에 보존했다.",
+  "cases": [
+    {
+      "question": "선물받은 상품인데 환불되나요?",
+      "expected_original": "선물 주문 교환",
+      "expected": [
+        "gift"
+      ]
+    },
+    {
+      "question": "옷이 생각보다 너무 오버핏인데 작은걸로 교환가능한가요?",
+      "expected_original": "사이즈 교환",
+      "expected": [
+        "size"
+      ]
+    },
+    {
+      "question": "옷이 사진보다 이상한것같아서 반품하고싶어요",
+      "expected_original": "단순 변심 반품",
+      "expected": [
+        "return"
+      ]
+    },
+    {
+      "question": "배송중에 생긴건지는 옷이 누래져있어요",
+      "expected_original": "파손.불량 접수",
+      "expected": [
+        "fault"
+      ]
+    },
+    {
+      "question": "반품하고싶은데 배송비가 따로 들어가나요?",
+      "expected_original": "반품 배송비",
+      "expected": [
+        "fee"
+      ]
+    },
+    {
+      "question": "저번주에 입으려고 시켰는데 아직 안와서 그냥 환불하고싶어요",
+      "expected_original": "판매자 책임 배송지연 반품,환불",
+      "expected": [
+        "delay"
+      ]
+    },
+    {
+      "question": "환불문의 넣었었는데 얼마나 걸리나요",
+      "expected_original": "환불 소요 기간",
+      "expected": [
+        "payment"
+      ]
+    },
+    {
+      "question": "아직 출고전이라고 뜨는데 주문취소하면 환불비가 따로 있나요?",
+      "expected_original": "출고 전 주문취소",
+      "expected": [
+        "cancel"
+      ]
+    },
+    {
+      "question": "커스텀 티셔츠만들기했는데 이니셜이 이상하게 됐어요 다시하든가 반품하고싶어요",
+      "expected_original": "주문제작 상품의 교환 반품",
+      "expected": [
+        "custom"
+      ]
+    },
+    {
+      "question": "너무 늦게와서 환불신청했는데 배송비가 따로 들어가나요?",
+      "expected_original": "판매자책임지연 반품.환불, 반품 배송비",
+      "expected": [
+        "delay",
+        "fee"
+      ]
+    },
+    {
+      "question": "A상품 선물 받았는데 환불받거나 다른 제품으로 변경가능한가요?",
+      "expected_original": "선물 주문교환",
+      "expected": [
+        "gift"
+      ]
+    }
+  ]
+}

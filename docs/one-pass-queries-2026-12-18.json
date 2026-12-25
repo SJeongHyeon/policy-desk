@@ -1,0 +1,91 @@
+{
+  "author": "Codex",
+  "purpose": "one-pass exploratory evaluation; no tuning on these questions before result capture",
+  "baseline_commit": "f6ba151",
+  "cases": [
+    {
+      "question": "동생이 준 코트를 다른 색상으로 교환할 수 있나요?",
+      "expected": [
+        "gift"
+      ]
+    },
+    {
+      "question": "바지 길이가 너무 길어요. 짧은 치수로 교환할래요",
+      "expected": [
+        "size"
+      ]
+    },
+    {
+      "question": "새로 산 셔츠에 구멍이 났어요. 어디에 접수하나요?",
+      "expected": [
+        "fault"
+      ]
+    },
+    {
+      "question": "반품 배송비가 3천원 맞나요?",
+      "expected": [
+        "fee"
+      ]
+    },
+    {
+      "question": "반품 검수 끝났는데 환불까지 며칠 걸리나요?",
+      "expected": [
+        "payment"
+      ]
+    },
+    {
+      "question": "판매자가 배송을 잘못 늦춰서 받은 지 10일째인데 반품 가능한가요?",
+      "expected": [
+        "delay"
+      ]
+    },
+    {
+      "question": "택배가 아직 출발 전인데 주문을 취소하고 싶어요",
+      "expected": [
+        "cancel"
+      ]
+    },
+    {
+      "question": "엄마가 보내준 목걸이를 교환하고 싶어요",
+      "expected": [
+        "gift"
+      ]
+    },
+    {
+      "question": "선물로 받은 바지가 너무 커서 교환할래요",
+      "expected": [
+        "gift",
+        "size"
+      ]
+    },
+    {
+      "question": "단순 변심으로 각인 반지를 반품할 수 있나요?",
+      "expected": [
+        "custom"
+      ]
+    },
+    {
+      "question": "새 옷 추천해 주세요",
+      "expected": []
+    },
+    {
+      "question": "배송이 너무 늦는데 지금 어디쯤인가요?",
+      "expected": []
+    },
+    {
+      "question": "반품하고 싶은데 사유는 나중에 알려드릴게요",
+      "expected": []
+    },
+    {
+      "question": "디자인이 마음에 들어서 비슷한 옷 찾고 있어요",
+      "expected": []
+    },
+    {
+      "question": "블라우스 단추가 처음부터 빠져 있었고 반품 배송비도 궁금해요",
+      "expected": [
+        "fault",
+        "fee"
+      ]
+    }
+  ]
+}
