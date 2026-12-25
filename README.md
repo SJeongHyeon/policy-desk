@@ -1,6 +1,6 @@
 # 정책 데스크
 
-가상 쇼핑몰의 교환·환불 문의에 관련된 정책을 찾는 개인 프로젝트. 현재 버전은 로컬 키워드 검색과 근거 연결 답변을 제공한다. Plasmaone 템플릿을 적용한 시연 화면은 `plasmaone/`에 있다.
+가상 쇼핑몰의 교환·환불 문의에 관련된 정책을 찾는 개인 프로젝트. 현재 버전은 로컬 키워드 검색과 근거 연결 답변을 제공한다. [공개 화면](https://sjeonghyeon.github.io/policy-desk/)은 `plasmaone/`의 앱을 GitHub Pages에 게시한 것이다.
 
 ## 실행
 
@@ -8,9 +8,9 @@
 - 검증: Node.js 22 이상에서 `plasmaone/`의 의존성을 설치한 뒤 프로젝트 상위 폴더에서 `node --test`를 실행한다. 화면 타입 검사는 `npm run lint --prefix plasmaone`으로 한다.
 - CI: GitHub Actions를 사용할 때 push와 pull request마다 같은 테스트가 실행된다.
 
-## 공개 시연 준비
+## 공개 배포
 
-`node scripts/build-demo.js`로 Plasmaone 정책 시연 앱과 검색 코드, 캐릭터 이미지에 필요한 실행 파일만 `_site/`에 준비할 수 있다. GitHub Pages 게시 작업 흐름은 수동 실행 전용이며, 현재 원격 저장소와 공개 URL은 없다. 준비 상태와 실제 공개 전 단계는 [공개 시연 준비 기록](docs/public-demo-readiness.md)에 정리했다.
+`node scripts/build-demo.js`로 Plasmaone 앱과 검색 코드, 캐릭터 이미지에 필요한 실행 파일만 `_site/`에 준비할 수 있다. [공개 저장소](https://github.com/SJeongHyeon/policy-desk)의 GitHub Pages 작업 흐름은 수동 실행 전용이다. 게시 과정과 URL 확인 결과는 [공개 배포 기록](docs/public-demo-readiness.md)에 정리했다.
 
 ## 새 문의 평가
 
@@ -59,4 +59,4 @@ Codex가 만든 15개 문의의 표현 개선 기록은 `docs/query-coverage-fol
 
 1. 작성자가 정책과 독립 평가 질문을 확정하고 기준선의 실패 사례를 기록한다.
 2. 복수 정책 검색과 근거 부족 대응을 검증하고 정책 문구에 근거 링크를 연결한다. (완료)
-3. 공개 저장소와 Pages URL을 만든 뒤 배포 환경에서 정상 질문, 범위 밖 질문, 근거 링크를 확인한다. 모델 API를 사용하지 않으므로 이 버전에는 호출 비용이 없다.
+3. 공개 저장소와 Pages URL을 만들고 배포 환경에서 정상 질문, 범위 밖 질문, 근거 링크를 확인한다. (완료) 모델 API를 사용하지 않으므로 이 버전에는 호출 비용이 없다.
